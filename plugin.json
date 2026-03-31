@@ -1,0 +1,8 @@
+{
+  "name": "reflective-sidecar",
+  "version": "0.1.0",
+  "description": "Extracts conversation artifacts post-turn for session memory continuity",
+  "main": "index.js",
+  "author": "Athena",
+  "type": "hook"
+}

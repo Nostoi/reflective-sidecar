@@ -1,0 +1,22 @@
+{
+  "id": "reflective-sidecar",
+  "name": "reflective-sidecar",
+  "version": "0.1.0",
+  "description": "Extracts conversation artifacts post-turn for session memory continuity",
+  "author": "Athena",
+  "type": "hook",
+  "hooks": ["message_sent"],
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "outputDir": { "type": "string" },
+      "enabled": { "type": "boolean" }
+    }
+  },
+  "permissions": ["filesystem:write"],
+  "enabled": true,
+  "config": {
+    "outputDir": "~/.openclaw/workspace/memory/sidecar",
+    "enabled": true
+  }
+}
